@@ -1,0 +1,59 @@
+# Note: CFF 1.2.0 has no "preprint" reference type, so a preprint is recorded as
+# type: article with the server as the journal. Swap in the real journal, volume
+# and DOI when the paper is accepted.
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint in preferred-citation."
+title: "Merritt_AATD: analysis code for AT2-intrinsic Z-AAT expression and emphysema predisposition"
+abstract: "Analysis code accompanying Merritt et al. (bioRxiv 2026) on AT2-intrinsic Z-AAT expression, inflammatory and proteotoxic stress responses, and emphysema predisposition. Covers two primary human lung datasets, one iAT2 dataset and one murine dataset."
+type: software
+license: MIT
+repository-code: "https://github.com/CReM-BU/Merritt_AATD"
+url: "https://crem.bu.edu/"
+keywords:
+  - single-cell
+  - lung
+  - alveolar
+  - alpha-1-antitrypsin
+  - emphysema
+  - ipsc
+  - reproducible-research
+authors:
+  - family-names: "Merritt"
+    given-names: "Carly"
+    affiliation: "Center for Regenerative Medicine, Boston University"
+  - family-names: "Wilson"
+    given-names: "Andrew A."
+    affiliation: "Center for Regenerative Medicine, Boston University"
+
+preferred-citation:
+  type: article
+  title: "AT2-intrinsic Z-AAT expression drives conserved inflammatory and proteotoxic stress responses and predisposes to emphysema"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.04.06.715869"
+  url: "https://www.biorxiv.org/content/10.64898/2026.04.06.715869v1"
+  authors:
+    - family-names: "Merritt"
+      given-names: "Carly"
+    - family-names: "Griffin"
+      given-names: "Rose P."
+    - family-names: "Abo"
+      given-names: "Kristine M."
+    - family-names: "Kaserman"
+      given-names: "Joseph E."
+    - family-names: "Bawa"
+      given-names: "Pushpinder Singh"
+    - family-names: "Villacorta Martin"
+      given-names: "Carlos"
+    - family-names: "Wang"
+      given-names: "Feiya"
+    - family-names: "Morley"
+      given-names: "Michael"
+    - family-names: "Cho"
+      given-names: "Michael"
+    - family-names: "Basil"
+      given-names: "Maria C."
+    - family-names: "Sauler"
+      given-names: "Maor"
+    - family-names: "Wilson"
+      given-names: "Andrew A."
